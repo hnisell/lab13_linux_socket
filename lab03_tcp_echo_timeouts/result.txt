@@ -1,0 +1,8 @@
+=== терминал сервера ===
+server is listening on 9090
+new client ('127.0.0.1', 36974)
+recieved how are you
+client left 
+=== терминал клиента ===
+message (exit to quit): how are you
+echo how are you 
